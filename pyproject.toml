@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gitmachine"
+version = "0.1.0"
+description = "Git-aware sandboxed VM orchestration for AI agents"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["e2b>=1.0.0"]
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/open-gitagent/gitmachine-python"
+Repository = "https://github.com/open-gitagent/gitmachine-python"
